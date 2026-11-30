@@ -49,6 +49,7 @@
     "README.md"
   ],
   "scripts": {
+    "coverage": "node --test --experimental-test-coverage \"test/*.test.mjs\"",
     "harness:check": "node --check index.js && node --check lib/client.js && node scripts/check-client-contract.mjs && node scripts/check-typert-codec.mjs",
     "check:client-contract": "node scripts/check-client-contract.mjs",
     "check:typert-codec": "node scripts/check-typert-codec.mjs",
