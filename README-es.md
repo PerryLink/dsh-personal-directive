@@ -12,7 +12,7 @@ Edición **de framework** del fork de «Infinite Generation One» para DeepSeek 
 
 Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
 
-![Diagrama de flujo de dsh-personal-directive: instalar → abrir panel → actuar.](docs/assets/dsh-personal-directive-flow.svg)
+![Diagrama de flujo de dsh-personal-directive: instalar → abrir panel → actuar.](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 
 *Resumen del flujo: instalar → abrir panel → actuar. Los ejemplos siguientes usan la superficie de comandos real.*
 

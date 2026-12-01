@@ -12,7 +12,7 @@ DeepSeek Harness 的「无限一代」二次开发**框架版**：保留原版�
 
 最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.1`（2026-11-22）。
 
-![dsh-personal-directive 工作流图：安装 → 打开面板 → 操作。](docs/assets/dsh-personal-directive-flow.svg)
+![dsh-personal-directive 工作流图：安装 → 打开面板 → 操作。](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 
 *工作流概览：安装 → 打开面板 → 操作。下面的示例使用实际命令面。*
 

@@ -13,7 +13,7 @@ DeepSeek Harness 的「无限一代」二次开发**框架版**：保留原版�
 
 最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.1`（2026-11-22）。
 
-![Workflow diagram for dsh-personal-directive: install → open panel → act.](docs/assets/dsh-personal-directive-flow.svg)
+![Workflow diagram for dsh-personal-directive: install → open panel → act.](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 
 *Workflow overview: install → open panel → act. The examples below use the real command surface.*
 
