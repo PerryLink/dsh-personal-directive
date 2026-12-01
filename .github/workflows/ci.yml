@@ -23,6 +23,9 @@ jobs:
       - name: Install
         run: pnpm install --frozen-lockfile
 
+      - name: Check
+        run: pnpm run check
+
       - name: Syntax check
         run: pnpm run harness:check
 
