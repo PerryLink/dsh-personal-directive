@@ -24,7 +24,8 @@
   "exports": {
     ".": "./index.js",
     "./client": "./lib/client.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
   },
   "dsh": {
     "client": {
@@ -46,7 +47,8 @@
     "scripts",
     "cordis.patch.yml",
     "prompts",
-    "README.md"
+    "README.md",
+    "locale/*.json"
   ],
   "scripts": {
     "coverage": "node --test --experimental-test-coverage \"test/*.test.mjs\"",
