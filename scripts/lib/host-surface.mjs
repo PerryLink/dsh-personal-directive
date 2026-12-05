@@ -156,9 +156,14 @@ export function parseRuntimeExports(jsPath) {
     }
   }
   if (!sawList) {
-    throw new HostSurfaceError(
-      `no \`export { ... }\` list found in ${jsPath}; cannot derive the runtime surface`,
-    )
+    for (const match of text.matchAll(/\bexports\.([A-Za-z_$][\w$]*)\s*=/g)) names.add(match[1])
+    for (const match of text.matchAll(/\bmodule\.exports\s*=\s*\{([^}]*)\}/g)) {
+      for (const entry of match[1].split(',')) {
+        const key = entry.split(':')[0].trim().replace(/^['"]|['"]$/g, '')
+        if (/^[A-Za-z_$][\w$]*$/.test(key)) names.add(key)
+      }
+    }
+    if (names.size === 0) throw new HostSurfaceError(`no export list or CJS exports found in ${jsPath}; cannot derive the runtime surface`)
   }
   return names
 }
@@ -225,7 +230,11 @@ function isDirectory(path) {
 export function loadHostPackageSurface(hostRoot, packageName) {
   const packageDir = resolvePackageDir(hostRoot, packageName)
   const manifest = JSON.parse(readText(join(packageDir, 'package.json')))
-  const targets = resolveExportTargets(packageDir, '.')
+  let targets = resolveExportTargets(packageDir, '.')
+  try {
+    const client = resolveExportTargets(packageDir, './client')
+    if (client.types !== undefined && client.default !== undefined) targets = client
+  } catch {}
   if (targets.types === undefined || targets.default === undefined) {
     throw new HostSurfaceError(
       `${packageName} declares neither \`types\` nor \`main\`; cannot derive its surface`,
@@ -272,8 +281,9 @@ export function loadHostPropUnions(hostRoot) {
   const unions = new Map()
   for (const contract of PROP_CONTRACTS) {
     const packageDir = resolvePackageDir(root, contract.package)
-    const dtsPath = join(packageDir, contract.dts)
-    if (!existsSync(dtsPath)) continue
+    const dtsCandidates = [join(packageDir, contract.dts), join(packageDir, contract.dts.replace('/types/', '/types/client/'))]
+    const dtsPath = dtsCandidates.find((candidate) => existsSync(candidate))
+    if (dtsPath === undefined) continue
     const members = parseStringUnion(readText(dtsPath), contract.typeName, contract.prop)
     if (members === null) {
       throw new HostSurfaceError(

@@ -10,7 +10,9 @@ DeepSeek Harness के लिए «Infinite Generation One» के फोर�
 
 > यह प्रोजेक्ट मूल प्रोजेक्ट पर आधारित एक व्यक्तिगत संस्करण है, मूल लेखक की आधिकारिक रिलीज़ नहीं।
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+अंतिम सत्यापन: DeepSeek Harness.
+
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 ![dsh-personal-directive कार्यप्रवाह आरेख: इंस्टॉल → पैनल खोलें → कार्य।](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 
