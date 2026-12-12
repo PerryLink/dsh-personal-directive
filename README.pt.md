@@ -12,7 +12,7 @@ Edição **de framework** do fork de «Infinite Generation One» para o DeepSeek
 
 Última verificação: DeepSeek Harness.
 
-Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 ![Diagrama de fluxo de dsh-personal-directive: instalar → abrir painel → agir.](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 
