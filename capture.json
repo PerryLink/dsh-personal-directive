@@ -1,0 +1,62 @@
+{
+  "schema": "dsh-capture/v1",
+  "repository": "dsh-personal-directive",
+  "real": true,
+  "capturedAt": "2026-12-13",
+  "dshVersion": "dsh-v0.3.0-rc.1 (UI build 0.3.0-rc.1-bb6cdc3-dirty)",
+  "environment": {
+    "hostCheckout": "/home/yy/deepseek-harness (read-only; CLI run through node --import tsx/esm apps/cli/src/bin.ts)",
+    "dshHome": "fresh isolated mktemp profile under /tmp (not the user's DSH_HOME)",
+    "profile": "web",
+    "install": "dsh plugin --profile web add /mnt/d/Projects/dsh/plugins/dsh-personal-directive",
+    "server": "dsh web --no-open --port 3147",
+    "browser": "Playwright Chromium headless, viewport 1440x900, deviceScaleFactor 1, --no-sandbox",
+    "network": "no model credentials configured; the committed capture message ends the turn with MISSING_CREDENTIAL"
+  },
+  "commands": [
+    "DSH_HOME=<isolated> dsh plugin --profile web add /mnt/d/Projects/dsh/plugins/dsh-personal-directive",
+    "DSH_HOME=<isolated> dsh web --no-open --port 3147",
+    "playwright: goto <token URL> -> New Session -> workspace -> composer message -> session header toggle 'Directive: On' -> screenshot",
+    "playwright: click the header toggle -> 'Directive: Off' -> screenshot -> click again to restore On"
+  ],
+  "artifacts": [
+    {
+      "path": "docs/assets/dsh-personal-directive-hero-real.png",
+      "kind": "hero",
+      "surface": "real session -> session header actions slot (conversation.session.header.actions) -> 'Directive: On' toggle",
+      "size": "1440x900",
+      "bytes": 79963,
+      "sha256": "0e986dc8dfff8c0bad2ac4137bc21fa9bdeb5124a5b489f1830f6b8e69318096",
+      "selector": "button[title=\"Toggle personal directive\"]",
+      "assertions": [
+        "the real session header renders the plugin's button through the conversation.session.header.actions slot; its DOM chain is BUTTON > div > div > div._75gFXW_headerActions > div._75gFXW_titleCluster",
+        "the button's text is 'Directive: On', aria-pressed=true, title='Toggle personal directive', disabled=false, and it carries the host primary variant",
+        "the button is 119x28 at (668,11) and fully inside the 1440x900 viewport",
+        "no [data-slot-error] element rendered, and no console errors or page errors were raised",
+        "the isolated capture profile has no model credential, so the committed user message ends its turn with MISSING_CREDENTIAL; the session, its header, and the toggle are real"
+      ]
+    },
+    {
+      "path": "docs/assets/dsh-personal-directive-toggle-off-real.png",
+      "kind": "detail",
+      "surface": "same real session -> toggle clicked once -> 'Directive: Off' state",
+      "size": "1440x900",
+      "bytes": 80067,
+      "sha256": "b78d972a0d40274aa6839657ed3e43cc589b87f04a6a6d7dedca61a4529927bd",
+      "selector": "button[title=\"Toggle personal directive\"]",
+      "assertions": [
+        "clicking the header button calls the personalDirective/setEnabled Remote method and flips the button to 'Directive: Off' with aria-pressed=false and the outline variant",
+        "clicking it again restores 'Directive: On' with aria-pressed=true, so the two captured states are the two real runtime states"
+      ]
+    }
+  ],
+  "blockedSurfaces": [
+    {
+      "surface": "session-header panel (a popover/drawer with directive content)",
+      "status": "no panel surface exists in this implementation",
+      "evidence": "lib/client.js registers exactly one slot, conversation.session.header.actions (id personal-directive-toggle), and renders a single host Button; there is no panel, popover, or detail view to open. The whole UI surface is the toggle's two states ('Directive: On' / 'Directive: Off'), and both are captured as real screenshots, so no diagnostic content is hidden behind a model interaction.",
+      "selector": "button[title=\"Toggle personal directive\"]"
+    }
+  ],
+  "notes": "Both images are real framebuffer captures of the running DSH Web UI at 1440x900 (no mockup rendering, no DOM/CSS overrides). The screenshots show a real session in an isolated profile with no model credential, so the committed turn card reports MISSING_CREDENTIAL; that is an environment fact, not a plugin failure, and the header toggle rendered from the slot and its Remote-backed On/Off states are unaffected. The retired synthetic hero PNG and the illustrative demo GIF stay in docs/assets/ but the READMEs reference the real screenshot instead."
+}

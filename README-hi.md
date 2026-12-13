@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.20` (2026-12-13).
+> Release stamp: `0.2.21` (2026-12-13).
 
-वर्तमान संस्करण `0.2.20`।
+वर्तमान संस्करण `0.2.21`।
 
 > ⚠️ यह प्रोजेक्ट DSH इकोसिस्टम से हटा दिया गया है और अब किसी भी कैटलॉग सूची में भाग नहीं लेता (2026-09-13)।
 
@@ -15,6 +15,12 @@ DeepSeek Harness के लिए «Infinite Generation One» के फोर�
 अंतिम सत्यापन: DeepSeek Harness.
 
 अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+
+<picture>
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-hero-real.png" width="100%" alt="DSH Web UI का वास्तविक स्क्रीनशॉट: वास्तविक सत्र की शीर्षक पट्टी में dsh-personal-directive का «Directive: On» टॉगल (क्लिक करके चालू/बंद करें)">
+</picture>
+
+*DSH Web UI का वास्तविक स्क्रीनशॉट: वास्तविक सत्र की शीर्षक पट्टी में निर्देश टॉगल (1440×900, dsh-v0.3.0-rc.1, 2026-12-13 को कैप्चर)। बंद स्थिति `docs/assets/dsh-personal-directive-toggle-off-real.png` के रूप में साथ रखी है; अलग कैप्चर प्रोफ़ाइल में मॉडल क्रेडेंशियल कॉन्फ़िगर नहीं है, इसलिए फ़्रेम में वह टर्न MISSING_CREDENTIAL के साथ समाप्त होता है।*
 
 ![dsh-personal-directive कार्यप्रवाह आरेख: इंस्टॉल → पैनल खोलें → कार्य।](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 

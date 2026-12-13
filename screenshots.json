@@ -1,16 +1,50 @@
 [
   {
+    "path": "docs/assets/dsh-personal-directive-hero-real.png",
+    "kind": "hero",
+    "alt": "Real screenshot of the DSH Web UI: the dsh-personal-directive 'Directive: On' toggle in the title bar of a real session",
+    "caption": "Real screenshot of the DSH Web UI: the directive toggle in a real session's title bar (1440×900, dsh-v0.3.0-rc.1, captured 2026-12-13).",
+    "real": true,
+    "illustrative": false,
+    "capturedAt": "2026-12-13",
+    "dshVersion": "dsh-v0.3.0-rc.1",
+    "viewport": "1440x900",
+    "sha256": "0e986dc8dfff8c0bad2ac4137bc21fa9bdeb5124a5b489f1830f6b8e69318096",
+    "command": "DSH_HOME=<isolated profile> dsh plugin --profile web add <repo> && DSH_HOME=<isolated profile> dsh web --no-open --port 3147",
+    "selector": "button[title=\"Toggle personal directive\"]",
+    "notes": "The session header renders the toggle through the conversation.session.header.actions slot. The isolated capture profile has no model credential, so the committed user turn ends with MISSING_CREDENTIAL; capture.json records the assertions."
+  },
+  {
+    "path": "docs/assets/dsh-personal-directive-toggle-off-real.png",
+    "kind": "detail",
+    "alt": "Real screenshot of the DSH Web UI: the same session header after clicking the toggle, now reading 'Directive: Off'",
+    "caption": "Real screenshot of the DSH Web UI: the toggle's Off state after a real click (1440×900, dsh-v0.3.0-rc.1, captured 2026-12-13).",
+    "real": true,
+    "illustrative": false,
+    "capturedAt": "2026-12-13",
+    "dshVersion": "dsh-v0.3.0-rc.1",
+    "viewport": "1440x900",
+    "sha256": "b78d972a0d40274aa6839657ed3e43cc589b87f04a6a6d7dedca61a4529927bd",
+    "command": "DSH_HOME=<isolated profile> dsh plugin --profile web add <repo> && DSH_HOME=<isolated profile> dsh web --no-open --port 3147",
+    "selector": "button[title=\"Toggle personal directive\"]",
+    "notes": "The click round-trips through the personalDirective/setEnabled Remote method; clicking again returns the button to 'Directive: On'."
+  },
+  {
     "path": "docs/assets/dsh-personal-directive-hero.png",
     "kind": "hero",
-    "alt": "dsh-personal-directive real test run",
-    "caption": "Illustrative mockup: rendered from command: node --test \"test/*.test.mjs\" — 30 tests passed, 0 failed. Full local test suite. Run 2026-11-01.",
-    "illustrative": true
+    "alt": "Archived synthetic dsh-personal-directive hero",
+    "caption": "Superseded synthetic hero, kept for history; the READMEs reference the real screenshot instead.",
+    "real": false,
+    "illustrative": true,
+    "retired": true
   },
   {
     "path": "docs/assets/dsh-personal-directive-demo.gif",
     "kind": "demo",
-    "alt": "dsh-personal-directive real test output replay",
+    "alt": "Animated dsh-personal-directive test output replay",
     "caption": "Illustrative mockup: The same recorded command output, replayed line by line.",
-    "illustrative": true
+    "real": false,
+    "illustrative": true,
+    "notes": "Synthetic animation rendered from recorded command output; it is not a screenshot. The hero PNG above is a real DSH Web UI screenshot."
   }
 ]

@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.20` (2026-12-13).
+> Release stamp: `0.2.21` (2026-12-13).
 
-Versão atual `0.2.20`。
+Versão atual `0.2.21`。
 
 > ⚠️ Este projeto foi retirado do ecossistema DSH e não participa mais de nenhuma listagem de catálogo (2026-09-13).
 
@@ -15,6 +15,12 @@ Edição **de framework** do fork de «Infinite Generation One» para o DeepSeek
 Última verificação: DeepSeek Harness.
 
 Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+
+<picture>
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-hero-real.png" width="100%" alt="Captura de tela real da DSH Web UI: o botão «Directive: On» do dsh-personal-directive na barra de título de uma sessão real (um clique alterna entre ligado/desligado)">
+</picture>
+
+*Captura de tela real da DSH Web UI: o botão da diretiva na barra de título de uma sessão real (1440×900, dsh-v0.3.0-rc.1, capturada em 2026-12-13). O estado Off fica ao lado como `docs/assets/dsh-personal-directive-toggle-off-real.png`; o perfil de captura isolado não tem credencial de modelo configurada, então o turno da imagem termina com MISSING_CREDENTIAL.*
 
 ![Diagrama de fluxo de dsh-personal-directive: instalar → abrir painel → agir.](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 

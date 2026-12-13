@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.21] - 2026-12-13
+
+### Changed
+
+- **The README hero is now a real DSH Web UI screenshot.** `docs/assets/dsh-personal-directive-hero-real.png` is a 1440×900 capture on `dsh-v0.3.0-rc.1` (2026-12-13) of a real session title bar with the plugin's `Directive: On` toggle rendered through the `conversation.session.header.actions` slot; `docs/assets/dsh-personal-directive-toggle-off-real.png` records the other runtime state after a real click (`Directive: Off`, then restored to On). All five READMEs reference the real hero and label it as a screenshot; the old synthetic hero PNG and the illustrative demo GIF stay in `docs/assets/`, but the PNG is no longer referenced. `capture.json`/`screenshots.json` now record `real: true`, the capture commands, the Playwright selector, the rendered assertions, and the fact that the implementation has no panel surface (the whole UI is the two-state toggle). The isolated capture profile has no model credential, so the session turn in the frame ends with MISSING_CREDENTIAL. No code/API change.
+
 ## [0.2.20] - 2026-12-13
 
 ### Fixed

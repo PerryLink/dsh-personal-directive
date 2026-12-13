@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.20` (2026-12-13).
+> Release stamp: `0.2.21` (2026-12-13).
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 > ⚠️ 此项目已从 DSH 生态撤除，不再参与任何目录收录（2026-09-13）。
 > ⚠️ This project has been withdrawn from the DSH ecosystem and no longer participates in any catalog listing (2026-09-13).
@@ -14,6 +14,12 @@ DeepSeek Harness 的「无限一代」二次开发**框架版**：保留原版�
 > 本项目是基于原项目的个人二次开发版本，不是原作者的官方发布版本。
 
 最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+
+<picture>
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-hero-real.png" width="100%" alt="Real screenshot of the DSH Web UI: the dsh-personal-directive 'Directive: On' toggle in the title bar of a real session (click to flip it on/off)">
+</picture>
+
+*Real screenshot of the DSH Web UI: the directive toggle in a real session's title bar (1440×900, dsh-v0.3.0-rc.1, captured 2026-12-13). The Off state is stored beside it as `docs/assets/dsh-personal-directive-toggle-off-real.png`; the isolated capture profile has no model credential configured, so the turn in the frame ends with MISSING_CREDENTIAL.*
 
 ![Workflow diagram for dsh-personal-directive: install → open panel → act.](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 

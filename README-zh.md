@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.20` (2026-12-13).
+> Release stamp: `0.2.21` (2026-12-13).
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 > ⚠️ 此项目已从 DSH 生态撤除，不再参与任何目录收录（2026-09-13）。
 
@@ -13,6 +13,12 @@ DeepSeek Harness 的「无限一代」二次开发**框架版**：保留原版�
 > 本项目是基于原项目的个人二次开发版本，不是原作者的官方发布版本。
 
 最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+
+<picture>
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-hero-real.png" width="100%" alt="DSH Web UI 真实截图：dsh-personal-directive 在真实会话标题栏里的「指令：开启」开关（点击即可在开启/关闭之间切换）">
+</picture>
+
+*DSH Web UI 真实截图：真实会话标题栏里的指令开关（1440×900，dsh-v0.3.0-rc.1，采集于 2026-12-13）。关闭态另存为 `docs/assets/dsh-personal-directive-toggle-off-real.png`；隔离采集 profile 未配置模型凭据，故画面中该回合以 MISSING_CREDENTIAL 结束。*
 
 ![dsh-personal-directive 工作流图：安装 → 打开面板 → 操作。](https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-flow.svg)
 
