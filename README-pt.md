@@ -1,6 +1,6 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.9` (2026-10-04).
+> Release stamp: `0.2.20` (2026-12-13).
 
 > ⚠️ Este projeto foi retirado do ecossistema DSH e não participa mais de nenhuma listagem de catálogo (2026-09-13).
 
@@ -94,6 +94,23 @@ dsh plugin --profile web remove dsh-personal-directive
 ```
 
 A chave «Diretiva: ativada / Diretiva: desativada» no topo é uma chave de execução e não equivale ao comando de desinstalação acima.
+
+## O que ele não faz
+
+- Não distribui o conteúdo do prompt original: `prompts/personal-directive.md` é apenas uma diretiva neutra de preenchimento, e o que você escrever nela (e sua qualidade) é responsabilidade sua (ver «Atribuição e licença»).
+- Mudar para o botão «指令：关闭» não desinstala nem esconde o plugin: não altera as `dependencies` do perfil, não mexe em `dsh.profile.bundles` e não apaga o diretório do plugin; apenas deixa vazio o segmento de system prompt deste plugin.
+- Não persiste o estado da chave nem muda a configuração global: `enabled` vive só na memória do processo do plugin, então reiniciar o `dsh web` volta ao «ativado» padrão.
+- Não acessa a rede, não envia nem sincroniza na nuvem sua diretiva pessoal: o arquivo é lido apenas do diretório de instalação e não há requisições de rede em tempo de execução.
+- Não verifica automaticamente o efeito do prompt nem a qualidade das respostas: a verificação só prova que o segmento aparece na requisição real, não que o modelo responda melhor (ver «Verificar se está em vigor»).
+- Não modifica os pesos do modelo nem contorna as políticas de segurança e as permissões de ferramentas do host ou do serviço de modelo (ver «Segurança e escopo de uso»).
+
+## Tabela de capacidades
+
+| O que você pergunta | O que ele verifica | O que ele não julga |
+|---|---|---|
+| A diretiva pessoal está ativa agora? | A chave de execução «指令：开启 / 关闭» na barra superior; quando ativada, a nova requisição inclui o segmento de `prompts/personal-directive.md`; quando desativada, esse segmento fica vazio | Não julga se a sua diretiva está bem escrita, nem altera requisições já enviadas |
+| O plugin ainda é compatível com o host? | `pnpm run harness:check`: `node --check`, a checagem de contrato do cliente (cada símbolo que `lib/client.js` desestrutura do host existe na superfície de tipos e nas exportações em tempo de execução do host, e o `variant` de `Button` pertence a `ButtonVariant`), e o portão do codec Typert (cada codec com `create()` e sem membro `schema`) | Não julga a renderização real da GUI; exige um checkout do host na máquina e não substitui o smoke completo do host |
+| Como confiro manualmente? | O dump de `dsh --profile web --dump-config` inclui `personal-directive` no bundle; em «Trajetória → System Prompt / 系统提示词» encontra-se `# Personal Directive` | Não julga se a saída do modelo atende às suas expectativas, nem valida o conteúdo de diretivas de terceiros |
 
 ## Compatibilidade
 

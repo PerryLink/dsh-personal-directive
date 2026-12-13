@@ -1,6 +1,6 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.9` (2026-10-04).
+> Release stamp: `0.2.20` (2026-12-13).
 
 > ⚠️ 此项目已从 DSH 生态撤除，不再参与任何目录收录（2026-09-13）。
 > ⚠️ This project has been withdrawn from the DSH ecosystem and no longer participates in any catalog listing (2026-09-13).
@@ -93,6 +93,23 @@ dsh plugin --profile web remove dsh-personal-directive
 ```
 
 本项目顶部的「指令：开启 / 指令：关闭」是运行时开关，不等同于上述卸载命令。
+
+## 它不做什么
+
+- 不随包发布原版提示词内容：`prompts/personal-directive.md` 只是中性占位指令，写什么、写得好不好由你负责（见「归属和许可证说明」）。
+- 切换「指令：关闭」不卸载、不隐藏插件：它不改 profile 的 `dependencies`，不改 `dsh.profile.bundles`，也不删除个人插件目录，只让本插件自己的系统提示词段为空。
+- 不持久化开关状态，也不改全局配置：`enabled` 只存在插件进程内存里，重启 `dsh web` 后回到默认「开启」。
+- 不联网、不上传、不云端同步你的个人指令：指令文件只从安装目录读取，运行时没有网络请求。
+- 不自动验证提示词效果或回答质量：验证只能证明提示词段出现在真实请求里，不能证明模型表现更好（见「验证是否生效」）。
+- 不修改模型权重，也不绕过宿主或模型服务的安全策略与工具权限（见「安全和使用范围」）。
+
+## 能力表
+
+| 你会问 | 它检查什么 | 它不判断什么 |
+|---|---|---|
+| 个人指令现在生效吗？ | 顶部「指令：开启 / 关闭」运行时开关；开启后新请求的系统提示词包含 `prompts/personal-directive.md` 段，关闭后该段为空 | 不判断你的指令内容写得好不好，也不改变已经发出的请求 |
+| 插件和宿主还兼容吗？ | `pnpm run harness:check`：`node --check`、客户端契约检查（`lib/client.js` 从宿主解构的每个符号在宿主类型面与运行时导出中都存在，`Button` 的 variant 属于宿主的 `ButtonVariant` 联合）、Typert codec 门禁（每个 codec 带 `create()` 函数、没有 `schema` 成员） | 不判断 GUI 的实际渲染效果；需要本机有宿主 checkout，不能替代宿主的完整冒烟 |
+| 手动怎么核对？ | `dsh --profile web --dump-config` 的 bundle 组合包含 `personal-directive`；「轨迹 → 系统提示词」里能搜到 `# Personal Directive` | 不判断模型输出是否符合你的期望，也不验证第三方指令内容 |
 
 ## Compatibility
 

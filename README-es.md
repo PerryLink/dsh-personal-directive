@@ -1,6 +1,6 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.9` (2026-10-04).
+> Release stamp: `0.2.20` (2026-12-13).
 
 > ⚠️ Este proyecto se retiró del ecosistema DSH y ya no participa en ningún listado de catálogo (2026-09-13).
 
@@ -94,6 +94,23 @@ dsh plugin --profile web remove dsh-personal-directive
 ```
 
 El interruptor «Directiva: activada / Directiva: desactivada» de la parte superior es un conmutador en tiempo de ejecución y no equivale al comando de desinstalación anterior.
+
+## Lo que no hace
+
+- No distribuye el contenido del prompt original: `prompts/personal-directive.md` es solo una directiva neutral de relleno, y lo que escribas en ella (y su calidad) es responsabilidad tuya (ver «Atribución y licencia»).
+- Cambiar al botón «指令：关闭» no desinstala ni oculta el plugin: no modifica las `dependencies` del perfil, no toca `dsh.profile.bundles` y no borra el directorio del plugin; solo deja vacío el segmento de system prompt de este plugin.
+- No persiste el estado del interruptor ni cambia la configuración global: `enabled` vive solo en la memoria del proceso del plugin, así que al reiniciar `dsh web` vuelve a «activado» por defecto.
+- No se conecta a la red, no sube ni sincroniza en la nube tu directiva personal: el archivo se lee solo del directorio de instalación y no hay peticiones de red en tiempo de ejecución.
+- No verifica automáticamente el efecto del prompt ni la calidad de las respuestas: la verificación solo demuestra que el segmento aparece en la petición real, no que el modelo responda mejor (ver «Verificar que surte efecto»).
+- No modifica los pesos del modelo ni elude las políticas de seguridad ni los permisos de herramientas del host o del servicio del modelo (ver «Seguridad y alcance de uso»).
+
+## Tabla de capacidades
+
+| Lo que preguntas | Qué comprueba | Qué no juzga |
+|---|---|---|
+| ¿La directiva personal está activa ahora? | El interruptor de ejecución «指令：开启 / 关闭» de la barra superior; al activarlo, la petición nueva incluye el segmento de `prompts/personal-directive.md`, al desactivarlo ese segmento queda vacío | No juzga si tu directiva está bien escrita, ni altera peticiones ya enviadas |
+| ¿El plugin sigue siendo compatible con el host? | `pnpm run harness:check`: `node --check`, la comprobación del contrato de cliente (cada símbolo que `lib/client.js` desestructura del host existe en la superficie de tipos y en las exportaciones en tiempo de ejecución del host, y el `variant` de `Button` pertenece a `ButtonVariant`), y la puerta del codec Typert (cada codec con `create()` y sin miembro `schema`) | No juzga el render real de la GUI; requiere un checkout del host en la máquina y no sustituye el smoke completo del host |
+| ¿Cómo lo compruebo a mano? | El dump de `dsh --profile web --dump-config` incluye `personal-directive` en el bundle; en «Trazas → System Prompt / 系统提示词» se encuentra `# Personal Directive` | No juzga si la salida del modelo cumple tus expectativas, ni valida el contenido de directivas de terceros |
 
 ## Compatibilidad
 

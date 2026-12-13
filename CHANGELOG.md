@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.20] - 2026-12-13
+
+### Changed
+
+- Docs structure: added a "What it does not do" boundary section and a "Capability table" (question / what it checks / what it does not judge) in all five languages, placed before the compatibility section; the release stamp now matches the package version. No code/API change.
+
 ## [0.2.19] - 2026-12-13
 
 ### Changed
