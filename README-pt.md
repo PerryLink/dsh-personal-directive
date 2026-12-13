@@ -2,6 +2,8 @@
 
 > Release stamp: `0.2.20` (2026-12-13).
 
+Versão atual `0.2.20`。
+
 > ⚠️ Este projeto foi retirado do ecossistema DSH e não participa mais de nenhuma listagem de catálogo (2026-09-13).
 
 - **Canal da loja 1024**: rode `npm i -g dsh1024` uma vez e depois `dsh1024 plugin --profile web add dsh-personal-directive` (conta para o ranking de instalações do [deepseek1024.com](https://deepseek1024.com)).
@@ -61,7 +63,7 @@ Também é possível empacotar primeiro e instalar pelo tarball local:
 
 ```powershell
 npm pack
-dsh plugin --profile <p> add ./dsh-personal-directive-0.2.0.tgz
+dsh plugin --profile <p> add ./dsh-personal-directive-<version>.tgz
 ```
 
 A instalação empacotada também instala as dependências. Depois de alterar o código é preciso reempacotar, reinstalar e reiniciar o `dsh web` para carregar o novo código do Host ou do cliente Web.

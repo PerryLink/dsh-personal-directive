@@ -2,6 +2,8 @@
 
 > Release stamp: `0.2.20` (2026-12-13).
 
+当前版本 `0.2.20`。
+
 > ⚠️ 此项目已从 DSH 生态撤除，不再参与任何目录收录（2026-09-13）。
 > ⚠️ This project has been withdrawn from the DSH ecosystem and no longer participates in any catalog listing (2026-09-13).
 
@@ -60,7 +62,7 @@ dsh plugin --profile <p> add github:PerryLink/dsh-personal-directive
 
 ```powershell
 npm pack
-dsh plugin --profile <p> add ./dsh-personal-directive-0.2.0.tgz
+dsh plugin --profile <p> add ./dsh-personal-directive-<version>.tgz
 ```
 
 打包安装同样会安装依赖。修改源码后需重新打包并重装，并重启 `dsh web` 才能加载新的 Host 或 Web 客户端代码。

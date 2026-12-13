@@ -2,6 +2,8 @@
 
 > Release stamp: `0.2.20` (2026-12-13).
 
+वर्तमान संस्करण `0.2.20`।
+
 > ⚠️ यह प्रोजेक्ट DSH इकोसिस्टम से हटा दिया गया है और अब किसी भी कैटलॉग सूची में भाग नहीं लेता (2026-09-13)।
 
 - **1024 स्टोर चैनल**: एक बार `npm i -g dsh1024` चलाएँ, फिर `dsh1024 plugin --profile web add dsh-personal-directive` (यह [deepseek1024.com](https://deepseek1024.com) की इंस्टॉल रैंकिंग में गिना जाता है)।
@@ -61,7 +63,7 @@ dsh plugin --profile <p> add github:PerryLink/dsh-personal-directive
 
 ```powershell
 npm pack
-dsh plugin --profile <p> add ./dsh-personal-directive-0.2.0.tgz
+dsh plugin --profile <p> add ./dsh-personal-directive-<version>.tgz
 ```
 
 पैक-इंस्टॉल भी निर्भरताएँ इंस्टॉल करता है। स्रोत बदलने के बाद दोबारा पैक, दोबारा इंस्टॉल और `dsh web` का पुनः आरंभ ज़रूरी है, तभी नया Host या Web क्लाइंट कोड लोड होगा।

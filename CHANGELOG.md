@@ -4,6 +4,10 @@
 
 ## [0.2.20] - 2026-12-13
 
+### Fixed
+
+- Docs: add the "current version" line to all five READMEs and replace the hard-coded `dsh-personal-directive-0.2.0.tgz` tarball example with `dsh-personal-directive-<version>.tgz`.
+
 ### Changed
 
 - Docs structure: added a "What it does not do" boundary section and a "Capability table" (question / what it checks / what it does not judge) in all five languages, placed before the compatibility section; the release stamp now matches the package version. No code/API change.
