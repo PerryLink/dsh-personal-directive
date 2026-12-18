@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.21` (2026-12-13).
+> Release stamp: `0.2.22` (2026-12-13).
 
-वर्तमान संस्करण `0.2.21`।
+वर्तमान संस्करण `0.2.22`।
 
 > ⚠️ यह प्रोजेक्ट DSH इकोसिस्टम से हटा दिया गया है और अब किसी भी कैटलॉग सूची में भाग नहीं लेता (2026-09-13)।
 
@@ -12,9 +12,8 @@ DeepSeek Harness के लिए «Infinite Generation One» के फोर�
 
 > यह प्रोजेक्ट मूल प्रोजेक्ट पर आधारित एक व्यक्तिगत संस्करण है, मूल लेखक की आधिकारिक रिलीज़ नहीं।
 
-अंतिम सत्यापन: DeepSeek Harness.
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 <picture>
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-hero-real.png" width="100%" alt="DSH Web UI का वास्तविक स्क्रीनशॉट: वास्तविक सत्र की शीर्षक पट्टी में dsh-personal-directive का «Directive: On» टॉगल (क्लिक करके चालू/बंद करें)">
@@ -124,7 +123,7 @@ dsh plugin --profile web remove dsh-personal-directive
 
 | पहलू | स्थिति |
 |---|---|
-| Harness | DeepSeek Harness `dsh-v0.3.0-rc.1` (`0.3.0-rc.1` लाइन पर पिन: devDependencies में `@deepseek-ai/dsh-typert-registry` और dependencies में `@deepseek-ai/dsh-typert-protocol`; `pnpm run harness:check` और `pnpm test` गेट द्वारा नियंत्रित; peer रेंज `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` भी स्वीकार करती है) |
+| Harness | DeepSeek Harness `dsh-v0.3.0-rc.4` (`0.3.0-rc.4` लाइन पर पिन: devDependencies में `@deepseek-ai/dsh-typert-registry` और dependencies में `@deepseek-ai/dsh-typert-protocol`; `pnpm run harness:check` और `pnpm test` गेट द्वारा नियंत्रित; peer रेंज `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` भी स्वीकार करती है) |
 
 ## प्रोजेक्ट का स्रोत
 

@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.21` (2026-12-13).
+> Release stamp: `0.2.22` (2026-12-13).
 
-Versión actual `0.2.21`。
+Versión actual `0.2.22`。
 
 > ⚠️ Este proyecto se retiró del ecosistema DSH y ya no participa en ningún listado de catálogo (2026-09-13).
 
@@ -12,9 +12,8 @@ Edición **de framework** del fork de «Infinite Generation One» para DeepSeek 
 
 > Este proyecto es una edición personal derivada del proyecto original, no una publicación oficial del autor original.
 
-Última verificación: DeepSeek Harness.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 <picture>
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-hero-real.png" width="100%" alt="Captura de pantalla real de la DSH Web UI: el conmutador «Directive: On» de dsh-personal-directive en la barra de título de una sesión real (un clic lo activa o desactiva)">
@@ -124,7 +123,7 @@ El interruptor «Directiva: activada / Directiva: desactivada» de la parte supe
 
 | Superficie | Estado |
 |---|---|
-| Harness | DeepSeek Harness `dsh-v0.3.0-rc.1` (fijado en la línea `0.3.0-rc.1`: `@deepseek-ai/dsh-typert-registry` en devDependencies y `@deepseek-ai/dsh-typert-protocol` en dependencies; con las puertas `pnpm run harness:check` y `pnpm test`; los rangos peer también admiten `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`) |
+| Harness | DeepSeek Harness `dsh-v0.3.0-rc.4` (fijado en la línea `0.3.0-rc.4`: `@deepseek-ai/dsh-typert-registry` en devDependencies y `@deepseek-ai/dsh-typert-protocol` en dependencies; con las puertas `pnpm run harness:check` y `pnpm test`; los rangos peer también admiten `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`) |
 
 ## Origen del proyecto
 

@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.21` (2026-12-13).
+> Release stamp: `0.2.22` (2026-12-13).
 
-当前版本 `0.2.21`。
+当前版本 `0.2.22`。
 
 > ⚠️ 此项目已从 DSH 生态撤除，不再参与任何目录收录（2026-09-13）。
 
@@ -12,7 +12,7 @@ DeepSeek Harness 的「无限一代」二次开发**框架版**：保留原版�
 
 > 本项目是基于原项目的个人二次开发版本，不是原作者的官方发布版本。
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.4`（2026-12-18）。
 
 <picture>
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-hero-real.png" width="100%" alt="DSH Web UI 真实截图：dsh-personal-directive 在真实会话标题栏里的「指令：开启」开关（点击即可在开启/关闭之间切换）">
@@ -122,7 +122,7 @@ dsh plugin --profile web remove dsh-personal-directive
 
 | 方面 | 状态 |
 |---|---|
-| Harness | DeepSeek Harness `dsh-v0.3.0-rc.1`（钉在 `0.3.0-rc.1` 线：devDependencies 中的 `@deepseek-ai/dsh-typert-registry` 与 dependencies 中的 `@deepseek-ai/dsh-typert-protocol` 均在该线；由 `pnpm run harness:check` 与 `pnpm test` 门禁把关；peer 区间亦接纳 `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`） |
+| Harness | DeepSeek Harness `dsh-v0.3.0-rc.4`（钉在 `0.3.0-rc.4` 线：devDependencies 中的 `@deepseek-ai/dsh-typert-registry` 与 dependencies 中的 `@deepseek-ai/dsh-typert-protocol` 均在该线；由 `pnpm run harness:check` 与 `pnpm test` 门禁把关；peer 区间亦接纳 `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`） |
 
 ## 项目来源
 

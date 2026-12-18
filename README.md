@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.21` (2026-12-13).
+> Release stamp: `0.2.22` (2026-12-13).
 
-当前版本 `0.2.21`。
+当前版本 `0.2.22`。
 
 > ⚠️ 此项目已从 DSH 生态撤除，不再参与任何目录收录（2026-09-13）。
 > ⚠️ This project has been withdrawn from the DSH ecosystem and no longer participates in any catalog listing (2026-09-13).
@@ -13,7 +13,7 @@ DeepSeek Harness 的「无限一代」二次开发**框架版**：保留原版�
 
 > 本项目是基于原项目的个人二次开发版本，不是原作者的官方发布版本。
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.4`（2026-12-18）。
 
 <picture>
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-personal-directive/main/docs/assets/dsh-personal-directive-hero-real.png" width="100%" alt="Real screenshot of the DSH Web UI: the dsh-personal-directive 'Directive: On' toggle in the title bar of a real session (click to flip it on/off)">
@@ -123,7 +123,7 @@ dsh plugin --profile web remove dsh-personal-directive
 
 | Surface | Status |
 |---|---|
-| Harness | DeepSeek Harness `dsh-v0.3.0-rc.1` (`0.3.0-rc.1` pin: `@deepseek-ai/dsh-typert-registry` in devDependencies and `@deepseek-ai/dsh-typert-protocol` in dependencies, both on that line; gated by `pnpm run harness:check` and `pnpm test`; the peer ranges also admit `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`) |
+| Harness | DeepSeek Harness `dsh-v0.3.0-rc.4` (`0.3.0-rc.4` pin: `@deepseek-ai/dsh-typert-registry` in devDependencies and `@deepseek-ai/dsh-typert-protocol` in dependencies, both on that line; gated by `pnpm run harness:check` and `pnpm test`; the peer ranges also admit `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`) |
 
 ## 项目来源
 
