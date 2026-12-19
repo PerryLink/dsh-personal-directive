@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.2.23] - 2026-12-18
+
+- **修复 package-lock 不同步**：同步 `package-lock.json` 至 DSH `0.3.0-rc.4` / cordis `4.2.1` 依赖（`npm ci --dry-run` 通过）；运行时/行为无变化。
+
 ## [0.2.22] - 2026-12-18
 
 - Compatibility: verify against DeepSeek Harness 0.3.0-rc.4 and refresh the README verification stamps; devDependencies/toolchain pins are aligned to 0.3.0-rc.4 (engines.dsh/peers only append >=0.3.0-0 <0.4.0-0 where the previous range did not already admit it).

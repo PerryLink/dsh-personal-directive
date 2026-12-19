@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.22` (2026-12-13).
+> Release stamp: `0.2.23` (2026-12-18).
 
-Versión actual `0.2.22`。
+Versión actual `0.2.23`。
 
 > ⚠️ Este proyecto se retiró del ecosistema DSH y ya no participa en ningún listado de catálogo (2026-09-13).
 
