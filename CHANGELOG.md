@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.2.24] - 2026-12-21
+
+- Maintenance release: sync the latest repository state, metadata and documentation.
+
 ## [0.2.23] - 2026-12-18
 
 - **修复 package-lock 不同步**：同步 `package-lock.json` 至 DSH `0.3.0-rc.4` / cordis `4.2.1` 依赖（`npm ci --dry-run` 通过）；运行时/行为无变化。

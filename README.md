@@ -1,8 +1,8 @@
 # dsh-personal-directive
 
-> Release stamp: `0.2.23` (2026-12-18).
+> Release stamp: `0.2.24` (2026-12-18).
 
-当前版本 `0.2.23`。
+当前版本 `0.2.24`。
 
 > ⚠️ 此项目已从 DSH 生态撤除，不再参与任何目录收录（2026-09-13）。
 > ⚠️ This project has been withdrawn from the DSH ecosystem and no longer participates in any catalog listing (2026-09-13).
