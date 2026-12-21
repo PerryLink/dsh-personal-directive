@@ -99,5 +99,9 @@
   "author": {
     "name": "PerryLink",
     "url": "https://github.com/PerryLink"
+  },
+  "homepage": "https://github.com/PerryLink/dsh-personal-directive#readme",
+  "bugs": {
+    "url": "https://github.com/PerryLink/dsh-personal-directive/issues"
   }
 }
