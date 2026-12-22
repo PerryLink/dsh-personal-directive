@@ -49,6 +49,8 @@
     "cordis.patch.yml",
     "prompts",
     "README.md",
+    "README-en.md",
+    "docs/*.md",
     "locale/*.json"
   ],
   "scripts": {
