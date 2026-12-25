@@ -11,7 +11,7 @@
 ![dsh-personal-directive live toggle in the DeepSeek Harness Web UI title bar](docs/assets/dsh-personal-directive-hero-real.png)
 
 <!-- automd:compat -->
-DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · Web title-bar toggle
+DSH `>=0.3.0-rc.4 <0.5.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · Web title-bar toggle
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -73,7 +73,7 @@ No se requieren claves de configuración de Schemastery. Edita `prompts/personal
 
 ## Compatibilidad
 
-- **DeepSeek Harness**: `>=0.3.0-rc.4 <0.4.0-0` (perfil `web`)
+- **DeepSeek Harness**: `>=0.3.0-rc.4 <0.5.0-0` (perfil `web`)
 - **Node.js**: `>=24.9.0 <25`
 - **Dependencias peer**: React `^18.0.0 || ^19.0.0` y paquetes de DSH Web Client
 

@@ -11,7 +11,7 @@
 ![dsh-personal-directive 在 DeepSeek Harness Web UI 顶栏中的实时开关截图](docs/assets/dsh-personal-directive-hero-real.png)
 
 <!-- automd:compat -->
-DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · Web 顶栏开关
+DSH `>=0.3.0-rc.4 <0.5.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · Web 顶栏开关
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -73,7 +73,7 @@ dsh plugin --profile web add github:PerryLink/dsh-personal-directive
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.3.0-rc.4 <0.4.0-0`（面向 `web` Profile）
+- **DeepSeek Harness**：`>=0.3.0-rc.4 <0.5.0-0`（面向 `web` Profile）
 - **Node.js**：`>=24.9.0 <25`
 - **前端对等依赖**：React `^18.0.0 || ^19.0.0` 及 DSH Web Client API
 
